@@ -1,6 +1,7 @@
 import { logError } from "@/logger";
 import { safeFetch } from "@/utils";
 import { Notice, TFile, Vault } from "obsidian";
+import { Buffer } from "@craftzdog/react-native-buffer";
 
 export interface ImageContent {
   type: "image_url";
